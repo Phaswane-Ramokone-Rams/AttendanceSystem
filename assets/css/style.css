@@ -1,0 +1,13 @@
+
+:root{
+  --brand:#ff6a00;
+  --accent:#198754;
+}
+.navbar-brand img{height:28px; width:28px; margin-right:.5rem}
+.fc .fc-daygrid-day.fc-day-today{background:#fff7e6;}
+.fc .present-event{background:var(--accent); border-color:var(--accent); color:#fff;}
+.fc .weekly-off{background:#f8f9fa; border:1px dashed #ced4da; color:#6c757d;}
+.badge-pill{border-radius:50rem;}
+.card-title .month-label{color:#6c757d;font-weight:400;font-size:.95rem}
+.header-bar{background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:.5rem;}
+.footer{color:#6c757d;font-size:.85rem}
